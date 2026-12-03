@@ -1,0 +1,8 @@
+# Artefacts temporaires de travail
+mon_portfolio.zip
+paroisse.zip
+paroisse_inspect/
+
+# Fichiers système macOS
+.DS_Store
+**/.DS_Store
